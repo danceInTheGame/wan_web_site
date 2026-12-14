@@ -4,7 +4,7 @@ Page web statique et autonome (HTML, CSS et JavaScript, sans framework) destiné
 
 ## Aperçu local
 
-Depuis le dossier `website/` :
+À la racine du dépôt :
 
 ```bash
 python3 -m http.server 8000
@@ -18,11 +18,11 @@ Tous les boutons « Télécharger » utilisent le lien de téléchargement défi
 
 ## Publier sur GitHub Pages
 
-Le workflow `.github/workflows/website-pages.yml` (à la racine du dépôt) publie uniquement le dossier `website/` lorsqu’il est poussé sur `main`, ou à la demande depuis l’onglet **Actions**.
+Le workflow `.github/workflows/pages.yml` publie la racine du dépôt lorsqu’elle est poussée sur `main`, ou à la demande depuis l’onglet **Actions**.
 
-Prérequis dans le dépôt GitHub : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
+Activation unique requise dans le dépôt GitHub : **Settings → Pages → Build and deployment → Source : GitHub Actions**, puis relancer le workflow **Publish Wan website**.
 
-Le site peut aussi être déployé tel quel sur Netlify, Vercel, Cloudflare Pages ou tout hébergeur statique, avec `website/` comme dossier racine.
+Le site peut aussi être déployé tel quel sur Netlify, Vercel, Cloudflare Pages ou tout hébergeur statique, avec la racine du dépôt comme dossier publié.
 
 ## Contenu
 
