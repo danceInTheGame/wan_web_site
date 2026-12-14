@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wan — Toutes vos chaînes TV en direct</title>
+  <meta name="description" content="Wan réunit le meilleur de la télévision en direct sur smartphone Android : sport, cinéma, séries, jeunesse, informations et musique. Essayez gratuitement pendant 14 jours.">
+  <meta name="theme-color" content="#050b18">
+  <meta property="og:title" content="Wan — Toutes vos chaînes TV en direct">
+  <meta property="og:description" content="Sport, cinéma, séries, jeunesse et informations en direct. Essai gratuit de 14 jours, puis Eco dès 2 000 FCFA.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/wan_logo.png">
+  <link rel="icon" href="assets/wan_logo.png">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-blue"></span>
+    <span class="orb orb-cyan"></span>
+    <span class="orb orb-red"></span>
+    <span class="grid-lines"></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Wan — retour à l’accueil">
+        <img src="assets/wan_logo.png" alt="Logo Wan" width="44" height="44">
+        <span>Wan<small>TV en direct</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <a href="#univers">Univers</a>
+        <a href="#experience">Expérience</a>
+        <a href="#installation">Installation</a>
+        <a href="#formules">Formules</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-small nav-cta" href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Télécharger
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="live-dot"></span> Nouveau · Essai gratuit de 14 jours</p>
+          <h1>Toutes vos chaînes.<br><span class="gradient-text">Partout.</span><br>Sans interruption.</h1>
+          <p class="hero-lead">
+            Sport en direct, cinéma, séries, émissions jeunesse, informations et musique :
+            Wan transforme votre téléphone en véritable centre de divertissement.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Télécharger Wan gratuitement
+            </a>
+            <a class="btn btn-ghost btn-large" href="#formules">Voir les formules</a>
+          </div>
+
+          <ul class="hero-benefits">
+            <li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg> 14 jours pour découvrir</li>
+            <li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg> Smartphone Android</li>
+            <li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg> Eco dès 2 000 FCFA</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" id="heroVisual" aria-label="Aperçu de Wan sur un téléviseur">
+          <div class="tv-shell" id="tvShell">
+            <div class="tv-topbar">
+              <span class="live-badge"><span class="live-dot"></span> EN DIRECT</span>
+              <span class="tv-time">Wan</span>
+              <span class="signal-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </div>
+            <div class="tv-screen">
+              <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1400&auto=format&fit=crop" alt="Match de football dans un grand stade" width="1400" height="800">
+              <div class="tv-overlay"></div>
+              <div class="now-playing">
+                <div>
+                  <strong>Match en direct</strong>
+                  <span>Suivez l’action comme si vous étiez dans le stade</span>
+                </div>
+                <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="progress-track" aria-hidden="true"><span></span></div>
+            </div>
+            <div class="tv-stand" aria-hidden="true"></div>
+          </div>
+
+          <article class="floating-card card-quality">
+            <span class="float-icon gold">
+              <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.2L12 17.3 6.4 20.1l1.2-6.2L3 9.6l6.3-.8L12 3z" fill="currentColor"/></svg>
+            </span>
+            <div><strong>Eco+ en HD</strong><small>Seulement +500 FCFA</small></div>
+          </article>
+
+          <article class="floating-card card-trial">
+            <span class="float-icon cyan">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.2 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z" fill="currentColor"/></svg>
+            </span>
+            <div><strong>14 jours offerts</strong><small>Pour chaque nouvel appareil</small></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee">
+          <span>Sport en direct</span><i>•</i><span>Cinéma</span><i>•</i><span>Séries</span><i>•</i><span>Jeunesse</span><i>•</i><span>Informations</span><i>•</i><span>Musique</span><i>•</i><span>Documentaires</span><i>•</i><span>Divertissement</span><i>•</i>
+          <span>Sport en direct</span><i>•</i><span>Cinéma</span><i>•</i><span>Séries</span><i>•</i><span>Jeunesse</span><i>•</i><span>Informations</span><i>•</i><span>Musique</span><i>•</i><span>Documentaires</span><i>•</i><span>Divertissement</span><i>•</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats-section">
+      <div class="container stats-grid reveal">
+        <div class="stat"><strong><span class="counter" data-target="5454">0</span>+</strong><span>chaînes du catalogue</span></div>
+        <div class="stat"><strong><span class="counter" data-target="14">0</span> jours</strong><span>d’essai gratuit</span></div>
+        <div class="stat"><strong>24/7</strong><span>des programmes en direct</span></div>
+        <div class="stat"><strong><span class="counter" data-target="2">0</span></strong><span>formules simples, sans engagement</span></div>
+      </div>
+    </section>
+
+    <!-- ================= UNIVERS ================= -->
+    <section class="section" id="univers">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow center"><span class="live-dot"></span> Un univers pour chaque envie</p>
+          <h2>Du stade au canapé,<br><span class="gradient-text">tout commence par un clic.</span></h2>
+          <p>Zappez entre les grands matchs, les films du soir, les séries à suivre, les programmes des enfants et les concerts qui font vibrer la maison.</p>
+        </div>
+
+        <div class="universe-grid">
+          <article class="universe-card reveal" style="--delay:.05s">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1200&auto=format&fit=crop" alt="Stade de football rempli de supporters" loading="lazy">
+            <div class="universe-content">
+              <span class="tag">Sport</span>
+              <h3>Le frisson du direct</h3>
+              <p>Les plus grandes affiches, l’intensité des stades et les émotions en temps réel.</p>
+            </div>
+          </article>
+
+          <article class="universe-card reveal" style="--delay:.12s">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop" alt="Fauteuils rouges d’une salle de cinéma" loading="lazy">
+            <div class="universe-content">
+              <span class="tag red">Cinéma &amp; Séries</span>
+              <h3>Des soirées magiques</h3>
+              <p>Films, séries et grandes histoires à savourer seul, en famille ou entre amis.</p>
+            </div>
+          </article>
+
+          <article class="universe-card reveal" style="--delay:.19s">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1200&auto=format&fit=crop" alt="Concert lumineux avec une foule en fête" loading="lazy">
+            <div class="universe-content">
+              <span class="tag gold">Musique &amp; Concerts</span>
+              <h3>L’énergie de la scène</h3>
+              <p>Des spectacles colorés et des ambiances qui transforment le salon en salle de concert.</p>
+            </div>
+          </article>
+
+          <article class="universe-card reveal" style="--delay:.26s">
+            <img src="https://images.unsplash.com/photo-1758687125866-6b9d86d41cc5?q=80&w=1200&auto=format&fit=crop" alt="Père et fils partageant un moment de divertissement avec du popcorn" loading="lazy">
+            <div class="universe-content">
+              <span class="tag cyan">Famille &amp; Jeunesse</span>
+              <h3>Des moments à partager</h3>
+              <p>Des programmes pour les enfants et des instants complices devant l’écran.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section experience" id="experience">
+      <div class="container experience-grid">
+        <div class="experience-copy reveal">
+          <p class="eyebrow"><span class="live-dot"></span> Conçu pour la fluidité</p>
+          <h2>Une image qui repart vite.<br><span class="gradient-text">Une diffusion qui tient.</span></h2>
+          <p>
+            Wan surveille vos flux en arrière-plan : renouvellement des accès, reprise du même segment
+            après une micro-coupure et bascule de source seulement après panne confirmée. Résultat :
+            moins d’attente, moins de rechargements, davantage de plaisir.
+          </p>
+
+          <div class="feature-list">
+            <article>
+              <span class="feature-icon blue"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 9.5h-6.5L13 2z" fill="currentColor"/></svg></span>
+              <div><h3>Démarrage rapide</h3><p>Retrouvez votre chaîne et la première image sans attendre inutilement.</p></div>
+            </article>
+            <article>
+              <span class="feature-icon cyan"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 3v4h-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><h3>Reprise automatique</h3><p>Après une brève coupure réseau, Wan réessaie le même flux avant de changer de source.</p></div>
+            </article>
+            <article>
+              <span class="feature-icon red"><svg viewBox="0 0 24 24"><path d="M4 5v14M4 12h13m0 0-4-4m4 4-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><h3>Navigation simple</h3><p>Une interface claire, pensée pour être maniée au tactile, où que vous soyez.</p></div>
+            </article>
+            <article>
+              <span class="feature-icon gold"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><h3>Mises à jour automatiques</h3><p>L’application vérifie les nouvelles versions et vous propose l’installation en douceur.</p></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="experience-visual reveal" style="--delay:.15s">
+          <img src="https://images.unsplash.com/photo-1758687125866-6b9d86d41cc5?q=80&w=1400&auto=format&fit=crop" alt="Famille détendue à la maison pendant un moment de divertissement partagé" loading="lazy">
+          <div class="experience-badge">
+            <span class="badge-pulse"></span>
+            <div><strong>Lecture stable</strong><small>Qualité Éco pour économiser les données,<br>HD avec Eco+ pour le spectacle.</small></div>
+          </div>
+          <div class="quality-switch" aria-hidden="true">
+            <span>Éco</span><span class="active">Auto</span><span>HD</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INSTALLATION ================= -->
+    <section class="section" id="installation">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow center"><span class="live-dot"></span> Installation en quelques minutes</p>
+          <h2>Prêt à passer à l’écran&nbsp;?</h2>
+          <p>Téléchargez l’APK, installez-le sur votre appareil Android, puis entrez votre numéro de téléphone pour activer votre essai gratuit.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal" style="--delay:.02s"><span>01</span><h3>Téléchargez</h3><p>Utilisez le bouton de téléchargement ci-dessous pour récupérer la dernière APK Wan.</p></article>
+          <article class="step-card reveal" style="--delay:.09s"><span>02</span><h3>Autorisez</h3><p>Si Android le demande, autorisez l’installation depuis le navigateur ou le gestionnaire de fichiers.</p></article>
+          <article class="step-card reveal" style="--delay:.16s"><span>03</span><h3>Installez</h3><p>Ouvrez le fichier téléchargé et confirmez l’installation sur votre téléphone.</p></article>
+          <article class="step-card highlight reveal" style="--delay:.23s"><span>04</span><h3>Profitez</h3><p>Saisissez votre numéro : votre essai gratuit de 14 jours démarre sur cet appareil.</p></article>
+        </div>
+
+        <div class="center-actions reveal">
+          <a class="btn btn-primary btn-large" href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Télécharger l’APK Wan
+          </a>
+          <p class="download-note">Téléchargement de l’APK · Pour smartphones Android</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORMULES ================= -->
+    <section class="section pricing-section" id="formules">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow center"><span class="live-dot"></span> Simple et sans engagement</p>
+          <h2>Commencez gratuitement.<br><span class="gradient-text">Choisissez ensuite votre rythme.</span></h2>
+          <p>Chaque nouvel appareil bénéficie de 14 jours d’essai. Ensuite, Eco fait le choix du budget, Eco+ celui du spectacle.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal" style="--delay:.02s">
+            <span class="price-tag">Découverte</span>
+            <h3>Essai gratuit</h3>
+            <p class="price"><strong>0</strong> FCFA</p>
+            <p class="duration">14 jours · premier compte de l’appareil</p>
+            <ul>
+              <li>Accès complet à la découverte</li>
+              <li>Qualité Éco, idéale pour tester</li>
+              <li>Sans carte bancaire</li>
+              <li>Un essai par appareil</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Commencer l’essai</a>
+          </article>
+
+          <article class="price-card reveal" style="--delay:.1s">
+            <span class="price-tag">Petit budget</span>
+            <h3>Eco</h3>
+            <p class="price"><strong>2 000</strong> FCFA</p>
+            <p class="duration">30 jours · l’essentiel, en douceur</p>
+            <ul>
+              <li>Toutes les chaînes en direct</li>
+              <li>Qualité Éco · données réduites</li>
+              <li>Parfait pour les petits budgets</li>
+              <li>Sans engagement</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Télécharger Wan</a>
+          </article>
+
+          <article class="price-card featured reveal" style="--delay:.18s">
+            <span class="recommend">★ Recommandé · seulement +500 FCFA</span>
+            <span class="price-tag gold-tag">Le meilleur de Wan</span>
+            <h3>Eco+</h3>
+            <p class="price"><strong>2 500</strong> FCFA</p>
+            <p class="duration">30 jours · le spectacle en HD</p>
+            <ul>
+              <li>Toutes les chaînes en direct</li>
+              <li>Qualité HD pour profiter de chaque détail</li>
+              <li>Support prioritaire</li>
+              <li>Le meilleur confort de lecture</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Télécharger Wan</a>
+          </article>
+        </div>
+
+        <p class="pricing-note reveal">Le renouvellement se fait simplement depuis l’écran d’abonnement de l’application, via le contact WhatsApp configuré pour le service.</p>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq-section" id="faq">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <p class="eyebrow center"><span class="live-dot"></span> Questions fréquentes</p>
+          <h2>Tout ce qu’il faut savoir</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">L’essai gratuit est-il vraiment gratuit ?<span></span></button>
+            <div class="faq-answer"><p>Oui. À la première inscription sur un appareil, vous recevez 14 jours d’essai sans carte bancaire. Un même appareil ne peut pas consommer plusieurs essais en changeant simplement de numéro ou en réinstallant l’application.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Sur quels appareils Wan fonctionne-t-il ?<span></span></button>
+            <div class="faq-answer"><p>Wan est conçu pour les smartphones Android. L’interface est adaptée au tactile et à une utilisation en mobilité, où que vous soyez.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Pourquoi télécharger un APK ?<span></span></button>
+            <div class="faq-answer"><p>L’APK permet d’installer Wan directement sur votre appareil, sans attendre une boutique applicative. Utilisez uniquement le lien officiel de cette page, puis autorisez l’installation si Android vous le demande.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Quelle est la différence entre Eco et Eco+ ?<span></span></button>
+            <div class="faq-answer"><p>Eco, à 2 000 FCFA pour 30 jours, privilégie la qualité Éco et la réduction des données. Eco+, à 2 500 FCFA pour 30 jours, ajoute la HD et un support prioritaire pour seulement 500 FCFA de plus.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Comment renouveler mon abonnement ?<span></span></button>
+            <div class="faq-answer"><p>Lorsque l’accès arrive à échéance, l’application affiche les formules et un bouton WhatsApp. Après confirmation du paiement, votre abonnement est activé puis détecté dans l’application.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">Les mises à jour sont-elles automatiques ?<span></span></button>
+            <div class="faq-answer"><p>Wan vérifie périodiquement les nouvelles versions, télécharge l’APK officiel après contrôles de sécurité, puis lance l’installateur. Selon votre appareil, Android peut demander une confirmation finale.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA FINAL ================= -->
+    <section class="final-cta">
+      <div class="container final-card reveal">
+        <img src="assets/wan_logo.png" alt="" width="92" height="92">
+        <h2>Votre prochain direct commence maintenant.</h2>
+        <p>Téléchargez Wan, activez vos 14 jours gratuits et retrouvez vos programmes où que vous soyez.</p>
+        <a class="btn btn-white btn-large" href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Télécharger Wan gratuitement
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#accueil">
+        <img src="assets/wan_logo.png" alt="Logo Wan" width="40" height="40">
+        <span>Wan<small>TV en direct</small></span>
+      </a>
+      <p>Le meilleur de la télévision, où que vous soyez.</p>
+      <nav aria-label="Liens de pied de page">
+        <a href="#univers">Univers</a>
+        <a href="#formules">Formules</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Télécharger</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Wan. Tous droits réservés.</p>
+      <p>Android est une marque de Google LLC. Photos : Unsplash.</p>
+    </div>
+  </footer>
+
+  <a class="floating-download" href="https://drive.google.com/file/d/1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Télécharger Wan gratuitement">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Télécharger</span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

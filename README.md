@@ -1,0 +1,34 @@
+# Site promotionnel Wan
+
+Page web statique et autonome (HTML, CSS et JavaScript, sans framework) destinée à promouvoir l’application Wan.
+
+## Aperçu local
+
+Depuis le dossier `website/` :
+
+```bash
+python3 -m http.server 8000
+```
+
+Puis ouvrir <http://localhost:8000>.
+
+## Lien de téléchargement
+
+Tous les boutons « Télécharger » utilisent le lien de téléchargement défini dans `index.html`. Pour le remplacer, cherchez les URLs contenant `1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN` et remplacez-les par la nouvelle adresse.
+
+## Publier sur GitHub Pages
+
+Le workflow `.github/workflows/website-pages.yml` (à la racine du dépôt) publie uniquement le dossier `website/` lorsqu’il est poussé sur `main`, ou à la demande depuis l’onglet **Actions**.
+
+Prérequis dans le dépôt GitHub : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
+
+Le site peut aussi être déployé tel quel sur Netlify, Vercel, Cloudflare Pages ou tout hébergeur statique, avec `website/` comme dossier racine.
+
+## Contenu
+
+- `index.html` — page promotionnelle complète
+- `styles.css` — design, animations et responsive
+- `script.js` — menu mobile, apparitions, compteurs, accordéon FAQ et inclinaison douce de la maquette TV
+- `assets/wan_logo.png` — logo Wan
+
+Les photographies d’illustration proviennent d’Unsplash.
