@@ -28,7 +28,7 @@ Le site peut aussi être déployé tel quel sur Netlify, Vercel, Cloudflare Page
 
 - `index.html` — page promotionnelle complète
 - `styles.css` — design, animations et responsive
-- `script.js` — menu mobile, apparitions, compteurs, accordéon FAQ et inclinaison douce de la maquette TV
+- `script.js` — menu mobile, apparitions, compteurs, accordéon FAQ, inclinaison de la maquette TV, zapping animé avec numéro de chaîne, animation « scan du QR code → TV/PC », barre de progression, lien actif et projecteur sur les cartes (tout est désactivé si l’utilisateur préfère réduire les animations)
 - `assets/wan_logo.png` — logo Wan
 
 Les photographies d’illustration proviennent d’Unsplash.

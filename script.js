@@ -88,6 +88,112 @@
     });
   }
 
+
+  // Barre de progression de lecture + lien actif dans le menu.
+  const progress = document.getElementById('scrollProgress');
+  const navLinks = [...document.querySelectorAll('.main-nav a[href^="#"]')];
+  const sections = navLinks
+    .map((link) => document.querySelector(link.getAttribute('href')))
+    .filter(Boolean);
+  let ticking = false;
+  const onScrollFx = () => {
+    ticking = false;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    if (progress) progress.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
+    const probe = window.scrollY + window.innerHeight * 0.35;
+    let current = null;
+    sections.forEach((section) => { if (section.offsetTop <= probe) current = section; });
+    navLinks.forEach((link) => {
+      link.classList.toggle('active', !!current && link.getAttribute('href') === `#${current.id}`);
+    });
+  };
+  window.addEventListener('scroll', () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(onScrollFx); }
+  }, { passive: true });
+  onScrollFx();
+
+  // Projecteur qui suit la souris sur les cartes.
+  if (finePointer && !prefersReducedMotion) {
+    document.querySelectorAll('.spot').forEach((card) => {
+      card.addEventListener('pointermove', (event) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+      });
+    });
+
+    // Cartes Univers : inclinaison 3D légère.
+    document.querySelectorAll('.universe-card').forEach((card) => {
+      card.addEventListener('pointermove', (event) => {
+        const rect = card.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-6px)`;
+      });
+      card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+    });
+  }
+
+  // Zapping dans la TV du hero : numéro de chaîne affiché, comme à la télécommande.
+  const tvScreen = document.getElementById('tvScreen');
+  if (tvScreen && !prefersReducedMotion) {
+    const slides = [...tvScreen.querySelectorAll('.zap-img')];
+    const osd = document.getElementById('tvOsd');
+    const title = document.getElementById('tvTitle');
+    const sub = document.getElementById('tvSub');
+    let index = 0;
+    let osdTimer = null;
+    const showOsd = (num) => {
+      osd.textContent = num;
+      osd.classList.add('show');
+      clearTimeout(osdTimer);
+      osdTimer = setTimeout(() => osd.classList.remove('show'), 1700);
+    };
+    const zap = () => {
+      if (document.hidden) return;
+      const next = (index + 1) % slides.length;
+      const target = slides[next];
+      showOsd(target.dataset.num);
+      setTimeout(() => {
+        tvScreen.classList.add('zapping');
+        setTimeout(() => {
+          slides[index].classList.remove('active');
+          target.classList.add('active');
+          title.textContent = target.dataset.title;
+          sub.textContent = target.dataset.sub;
+          index = next;
+        }, 180);
+        setTimeout(() => tvScreen.classList.remove('zapping'), 480);
+      }, 650);
+    };
+    setTimeout(() => showOsd(slides[0].dataset.num), 1200);
+    setInterval(zap, 4800);
+  }
+
+  // Scène TV & PC : scan du QR code puis diffusion, en boucle quand elle est visible.
+  const castStage = document.getElementById('castStage');
+  if (castStage) {
+    if (prefersReducedMotion) {
+      castStage.classList.add('connected');
+    } else {
+      let castTimer = null;
+      const cycle = () => {
+        castStage.classList.remove('connected');
+        castTimer = setTimeout(() => {
+          castStage.classList.add('connected');
+          castTimer = setTimeout(cycle, 5200);
+        }, 2600);
+      };
+      const castObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && !castTimer) cycle();
+          if (!entry.isIntersecting && castTimer) { clearTimeout(castTimer); castTimer = null; }
+        });
+      }, { threshold: 0.35 });
+      castObserver.observe(castStage);
+    }
+  }
+
   // FAQ en accordéon : une seule réponse ouverte à la fois.
   const faqItems = document.querySelectorAll('.faq-item');
   faqItems.forEach((item) => {
