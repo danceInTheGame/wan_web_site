@@ -4,7 +4,7 @@ Page web statique et autonome (HTML, CSS et JavaScript, sans framework) destiné
 
 ## Aperçu local
 
-À la racine du dépôt :
+Depuis le dossier `website/` :
 
 ```bash
 python3 -m http.server 8000
@@ -14,15 +14,15 @@ Puis ouvrir <http://localhost:8000>.
 
 ## Lien de téléchargement
 
-Tous les boutons « Télécharger » utilisent le lien de téléchargement défini dans `index.html`. Pour le remplacer, cherchez les URLs contenant `1PbxR7FkJ0LADjynhWpR8va2Gig2Hc0RN` et remplacez-les par la nouvelle adresse.
+Tous les boutons « Télécharger » pointent vers `https://danceinthegame.github.io/wan_web_site/wan.apk` : l’APK est déposé à la racine du dépôt `wan_web_site` (GitHub Pages), le téléchargement démarre donc directement, sans page intermédiaire ni choix de compte. Pour publier une nouvelle version, remplacez `wan.apk` dans ce dépôt (le fichier doit rester sous 100 Mo, limite de GitHub).
 
 ## Publier sur GitHub Pages
 
-Le workflow `.github/workflows/pages.yml` publie la racine du dépôt lorsqu’elle est poussée sur `main`, ou à la demande depuis l’onglet **Actions**.
+Le workflow `.github/workflows/website-pages.yml` (à la racine du dépôt) publie uniquement le dossier `website/` lorsqu’il est poussé sur `main`, ou à la demande depuis l’onglet **Actions**.
 
-Activation unique requise dans le dépôt GitHub : **Settings → Pages → Build and deployment → Source : GitHub Actions**, puis relancer le workflow **Publish Wan website**.
+Prérequis dans le dépôt GitHub : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
 
-Le site peut aussi être déployé tel quel sur Netlify, Vercel, Cloudflare Pages ou tout hébergeur statique, avec la racine du dépôt comme dossier publié.
+Le site peut aussi être déployé tel quel sur Netlify, Vercel, Cloudflare Pages ou tout hébergeur statique, avec `website/` comme dossier racine.
 
 ## Contenu
 
